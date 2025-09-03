@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-09-03T12:54:27.130102",
+  "challenge": "Ciudad Prisma - Infiltraci\u00f3n de Datos",
+  "heights": {
+    "bug": 19.529,
+    "dark": 20.064,
+    "dragon": 43.374,
+    "electric": 16.491,
+    "fairy": 19.41,
+    "fighting": 22.6,
+    "fire": 28.99,
+    "flying": 16.597,
+    "ghost": 14.728,
+    "grass": 16.822,
+    "ground": 19.323,
+    "ice": 18.273,
+    "normal": 15.665,
+    "poison": 33.706,
+    "psychic": 16.206,
+    "rock": 18.02,
+    "steel": 27.758,
+    "water": 22.758
+  },
+  "total_types": 18,
+  "pokemon_cache_size": 1302
+}
