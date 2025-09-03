@@ -1,0 +1,793 @@
+{
+  "timestamp": "2025-09-03T10:53:03.496608",
+  "most_balanced_planet": "Ryloth",
+  "planet_data": {
+    "ibf": 0.0,
+    "light_count": 1,
+    "dark_count": 1,
+    "total_count": 2,
+    "characters": [
+      {
+        "name": "Bib Fortuna",
+        "homeworld": "Ryloth",
+        "homeworld_url": "https://swapi.info/api/planets/37"
+      },
+      {
+        "name": "Ayla Secura",
+        "homeworld": "Ryloth",
+        "homeworld_url": "https://swapi.info/api/planets/37"
+      }
+    ]
+  },
+  "all_planets_ibf": {
+    "Tatooine": {
+      "ibf": 1.0,
+      "light_count": 10,
+      "dark_count": 0,
+      "total_count": 10,
+      "characters": [
+        {
+          "name": "Luke Skywalker",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "C-3PO",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "Darth Vader",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "Owen Lars",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "Beru Whitesun lars",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "R5-D4",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "Biggs Darklighter",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "Anakin Skywalker",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "Shmi Skywalker",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        },
+        {
+          "name": "Cliegg Lars",
+          "homeworld": "Tatooine",
+          "homeworld_url": "https://swapi.info/api/planets/1"
+        }
+      ]
+    },
+    "Naboo": {
+      "ibf": 0.8181818181818182,
+      "light_count": 10,
+      "dark_count": 1,
+      "total_count": 11,
+      "characters": [
+        {
+          "name": "R2-D2",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Palpatine",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Padm\u00e9 Amidala",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Jar Jar Binks",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Roos Tarpals",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Rugor Nass",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Ric Oli\u00e9",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Quarsh Panaka",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Gregar Typho",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Cord\u00e9",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        },
+        {
+          "name": "Dorm\u00e9",
+          "homeworld": "Naboo",
+          "homeworld_url": "https://swapi.info/api/planets/8"
+        }
+      ]
+    },
+    "Alderaan": {
+      "ibf": 1.0,
+      "light_count": 3,
+      "dark_count": 0,
+      "total_count": 3,
+      "characters": [
+        {
+          "name": "Leia Organa",
+          "homeworld": "Alderaan",
+          "homeworld_url": "https://swapi.info/api/planets/2"
+        },
+        {
+          "name": "Bail Prestor Organa",
+          "homeworld": "Alderaan",
+          "homeworld_url": "https://swapi.info/api/planets/2"
+        },
+        {
+          "name": "Raymus Antilles",
+          "homeworld": "Alderaan",
+          "homeworld_url": "https://swapi.info/api/planets/2"
+        }
+      ]
+    },
+    "Stewjon": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Obi-Wan Kenobi",
+          "homeworld": "Stewjon",
+          "homeworld_url": "https://swapi.info/api/planets/20"
+        }
+      ]
+    },
+    "Eriadu": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Wilhuff Tarkin",
+          "homeworld": "Eriadu",
+          "homeworld_url": "https://swapi.info/api/planets/21"
+        }
+      ]
+    },
+    "Kashyyyk": {
+      "ibf": 1.0,
+      "light_count": 2,
+      "dark_count": 0,
+      "total_count": 2,
+      "characters": [
+        {
+          "name": "Chewbacca",
+          "homeworld": "Kashyyyk",
+          "homeworld_url": "https://swapi.info/api/planets/14"
+        },
+        {
+          "name": "Tarfful",
+          "homeworld": "Kashyyyk",
+          "homeworld_url": "https://swapi.info/api/planets/14"
+        }
+      ]
+    },
+    "Corellia": {
+      "ibf": 1.0,
+      "light_count": 2,
+      "dark_count": 0,
+      "total_count": 2,
+      "characters": [
+        {
+          "name": "Han Solo",
+          "homeworld": "Corellia",
+          "homeworld_url": "https://swapi.info/api/planets/22"
+        },
+        {
+          "name": "Wedge Antilles",
+          "homeworld": "Corellia",
+          "homeworld_url": "https://swapi.info/api/planets/22"
+        }
+      ]
+    },
+    "Rodia": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Greedo",
+          "homeworld": "Rodia",
+          "homeworld_url": "https://swapi.info/api/planets/23"
+        }
+      ]
+    },
+    "Nal Hutta": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Jabba Desilijic Tiure",
+          "homeworld": "Nal Hutta",
+          "homeworld_url": "https://swapi.info/api/planets/24"
+        }
+      ]
+    },
+    "Bestine IV": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Jek Tono Porkins",
+          "homeworld": "Bestine IV",
+          "homeworld_url": "https://swapi.info/api/planets/26"
+        }
+      ]
+    },
+    "Kamino": {
+      "ibf": 0.3333333333333333,
+      "light_count": 2,
+      "dark_count": 1,
+      "total_count": 3,
+      "characters": [
+        {
+          "name": "Boba Fett",
+          "homeworld": "Kamino",
+          "homeworld_url": "https://swapi.info/api/planets/10"
+        },
+        {
+          "name": "Lama Su",
+          "homeworld": "Kamino",
+          "homeworld_url": "https://swapi.info/api/planets/10"
+        },
+        {
+          "name": "Taun We",
+          "homeworld": "Kamino",
+          "homeworld_url": "https://swapi.info/api/planets/10"
+        }
+      ]
+    },
+    "Trandosha": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Bossk",
+          "homeworld": "Trandosha",
+          "homeworld_url": "https://swapi.info/api/planets/29"
+        }
+      ]
+    },
+    "Socorro": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Lando Calrissian",
+          "homeworld": "Socorro",
+          "homeworld_url": "https://swapi.info/api/planets/30"
+        }
+      ]
+    },
+    "Bespin": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Lobot",
+          "homeworld": "Bespin",
+          "homeworld_url": "https://swapi.info/api/planets/6"
+        }
+      ]
+    },
+    "Mon Cala": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Ackbar",
+          "homeworld": "Mon Cala",
+          "homeworld_url": "https://swapi.info/api/planets/31"
+        }
+      ]
+    },
+    "Chandrila": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Mon Mothma",
+          "homeworld": "Chandrila",
+          "homeworld_url": "https://swapi.info/api/planets/32"
+        }
+      ]
+    },
+    "Endor": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Wicket Systri Warrick",
+          "homeworld": "Endor",
+          "homeworld_url": "https://swapi.info/api/planets/7"
+        }
+      ]
+    },
+    "Sullust": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Nien Nunb",
+          "homeworld": "Sullust",
+          "homeworld_url": "https://swapi.info/api/planets/33"
+        }
+      ]
+    },
+    "Cato Neimoidia": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Nute Gunray",
+          "homeworld": "Cato Neimoidia",
+          "homeworld_url": "https://swapi.info/api/planets/18"
+        }
+      ]
+    },
+    "Coruscant": {
+      "ibf": 1.0,
+      "light_count": 3,
+      "dark_count": 0,
+      "total_count": 3,
+      "characters": [
+        {
+          "name": "Finis Valorum",
+          "homeworld": "Coruscant",
+          "homeworld_url": "https://swapi.info/api/planets/9"
+        },
+        {
+          "name": "Adi Gallia",
+          "homeworld": "Coruscant",
+          "homeworld_url": "https://swapi.info/api/planets/9"
+        },
+        {
+          "name": "Jocasta Nu",
+          "homeworld": "Coruscant",
+          "homeworld_url": "https://swapi.info/api/planets/9"
+        }
+      ]
+    },
+    "Toydaria": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Watto",
+          "homeworld": "Toydaria",
+          "homeworld_url": "https://swapi.info/api/planets/34"
+        }
+      ]
+    },
+    "Malastare": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Sebulba",
+          "homeworld": "Malastare",
+          "homeworld_url": "https://swapi.info/api/planets/35"
+        }
+      ]
+    },
+    "Dathomir": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Darth Maul",
+          "homeworld": "Dathomir",
+          "homeworld_url": "https://swapi.info/api/planets/36"
+        }
+      ]
+    },
+    "Ryloth": {
+      "ibf": 0.0,
+      "light_count": 1,
+      "dark_count": 1,
+      "total_count": 2,
+      "characters": [
+        {
+          "name": "Bib Fortuna",
+          "homeworld": "Ryloth",
+          "homeworld_url": "https://swapi.info/api/planets/37"
+        },
+        {
+          "name": "Ayla Secura",
+          "homeworld": "Ryloth",
+          "homeworld_url": "https://swapi.info/api/planets/37"
+        }
+      ]
+    },
+    "Aleen Minor": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Ratts Tyerel",
+          "homeworld": "Aleen Minor",
+          "homeworld_url": "https://swapi.info/api/planets/38"
+        }
+      ]
+    },
+    "Vulpter": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Dud Bolt",
+          "homeworld": "Vulpter",
+          "homeworld_url": "https://swapi.info/api/planets/39"
+        }
+      ]
+    },
+    "Troiken": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Gasgano",
+          "homeworld": "Troiken",
+          "homeworld_url": "https://swapi.info/api/planets/40"
+        }
+      ]
+    },
+    "Tund": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Ben Quadinaros",
+          "homeworld": "Tund",
+          "homeworld_url": "https://swapi.info/api/planets/41"
+        }
+      ]
+    },
+    "Haruun Kal": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Mace Windu",
+          "homeworld": "Haruun Kal",
+          "homeworld_url": "https://swapi.info/api/planets/42"
+        }
+      ]
+    },
+    "Cerea": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Ki-Adi-Mundi",
+          "homeworld": "Cerea",
+          "homeworld_url": "https://swapi.info/api/planets/43"
+        }
+      ]
+    },
+    "Glee Anselm": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Kit Fisto",
+          "homeworld": "Glee Anselm",
+          "homeworld_url": "https://swapi.info/api/planets/44"
+        }
+      ]
+    },
+    "Iridonia": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Eeth Koth",
+          "homeworld": "Iridonia",
+          "homeworld_url": "https://swapi.info/api/planets/45"
+        }
+      ]
+    },
+    "Iktotch": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Saesee Tiin",
+          "homeworld": "Iktotch",
+          "homeworld_url": "https://swapi.info/api/planets/47"
+        }
+      ]
+    },
+    "Quermia": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Yarael Poof",
+          "homeworld": "Quermia",
+          "homeworld_url": "https://swapi.info/api/planets/48"
+        }
+      ]
+    },
+    "Dorin": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Plo Koon",
+          "homeworld": "Dorin",
+          "homeworld_url": "https://swapi.info/api/planets/49"
+        }
+      ]
+    },
+    "Champala": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Mas Amedda",
+          "homeworld": "Champala",
+          "homeworld_url": "https://swapi.info/api/planets/50"
+        }
+      ]
+    },
+    "Geonosis": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Poggle the Lesser",
+          "homeworld": "Geonosis",
+          "homeworld_url": "https://swapi.info/api/planets/11"
+        }
+      ]
+    },
+    "Mirial": {
+      "ibf": 1.0,
+      "light_count": 2,
+      "dark_count": 0,
+      "total_count": 2,
+      "characters": [
+        {
+          "name": "Luminara Unduli",
+          "homeworld": "Mirial",
+          "homeworld_url": "https://swapi.info/api/planets/51"
+        },
+        {
+          "name": "Barriss Offee",
+          "homeworld": "Mirial",
+          "homeworld_url": "https://swapi.info/api/planets/51"
+        }
+      ]
+    },
+    "Serenno": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Dooku",
+          "homeworld": "Serenno",
+          "homeworld_url": "https://swapi.info/api/planets/52"
+        }
+      ]
+    },
+    "Concord Dawn": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Jango Fett",
+          "homeworld": "Concord Dawn",
+          "homeworld_url": "https://swapi.info/api/planets/53"
+        }
+      ]
+    },
+    "Zolan": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Zam Wesell",
+          "homeworld": "Zolan",
+          "homeworld_url": "https://swapi.info/api/planets/54"
+        }
+      ]
+    },
+    "Ojom": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Dexter Jettster",
+          "homeworld": "Ojom",
+          "homeworld_url": "https://swapi.info/api/planets/55"
+        }
+      ]
+    },
+    "Skako": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Wat Tambor",
+          "homeworld": "Skako",
+          "homeworld_url": "https://swapi.info/api/planets/56"
+        }
+      ]
+    },
+    "Muunilinst": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "San Hill",
+          "homeworld": "Muunilinst",
+          "homeworld_url": "https://swapi.info/api/planets/57"
+        }
+      ]
+    },
+    "Shili": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Shaak Ti",
+          "homeworld": "Shili",
+          "homeworld_url": "https://swapi.info/api/planets/58"
+        }
+      ]
+    },
+    "Kalee": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Grievous",
+          "homeworld": "Kalee",
+          "homeworld_url": "https://swapi.info/api/planets/59"
+        }
+      ]
+    },
+    "Umbara": {
+      "ibf": -1.0,
+      "light_count": 0,
+      "dark_count": 1,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Sly Moore",
+          "homeworld": "Umbara",
+          "homeworld_url": "https://swapi.info/api/planets/60"
+        }
+      ]
+    },
+    "Utapau": {
+      "ibf": 1.0,
+      "light_count": 1,
+      "dark_count": 0,
+      "total_count": 1,
+      "characters": [
+        {
+          "name": "Tion Medon",
+          "homeworld": "Utapau",
+          "homeworld_url": "https://swapi.info/api/planets/12"
+        }
+      ]
+    }
+  }
+}
